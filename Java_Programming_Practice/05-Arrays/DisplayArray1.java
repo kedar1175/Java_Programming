@@ -1,4 +1,4 @@
-class program339
+class DisplayArray1
 {
     public static void main(String A[])
     {
