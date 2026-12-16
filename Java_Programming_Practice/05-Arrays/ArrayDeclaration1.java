@@ -1,6 +1,4 @@
 
-program341.java
-100%
 import java.util.Scanner;
 
 class program341
@@ -24,4 +22,4 @@ class program341
         }
     }
 }
-Displaying program341.java.
+
