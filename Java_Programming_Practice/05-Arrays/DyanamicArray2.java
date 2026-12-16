@@ -1,6 +1,4 @@
 
-program344.java
-100%
 import java.util.Scanner;
 
 class program344
@@ -39,4 +37,4 @@ class program344
         System.gc();
     }
 }
-Displaying program341.java.
+
