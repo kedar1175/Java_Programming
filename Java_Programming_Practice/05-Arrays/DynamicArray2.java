@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-class program344
+class DynamicArray2
 {
     public static void main(String A[])
     {
