@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-class program28
+class StudentInput2
 {
     public static void main(String A[])
     {
