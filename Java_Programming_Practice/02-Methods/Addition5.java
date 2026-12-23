@@ -12,7 +12,7 @@ class Arithematic
     }
 }
 
-class program37
+class Addition5
 {
     public static void main(String A[])
     {
