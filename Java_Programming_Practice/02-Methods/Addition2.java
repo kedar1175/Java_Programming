@@ -2,7 +2,7 @@
 
 import java.util.Scanner;
 
-class program34
+class Addition2
 {
     public int Addition(int iNo1, int iNo2)
     {
