@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-class program57
+class DisplayFrequency1
 {   
     public static void main(String A[])
     {
